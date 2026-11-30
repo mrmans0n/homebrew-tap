@@ -1,13 +1,13 @@
 cask "alas" do
-  version "0.24.11"
+  version "0.24.12"
 
   on_arm do
-    sha256 "c409d0abbb90421efdd0b7967d6a284858c2d4217c6fa42bb830962dac1e35e1"
+    sha256 "815a94f572184de12ba027f85edae7b927e244e1ebbcef711143984c88fd648b"
 
     url "https://github.com/mrmans0n/alas/releases/download/v#{version}/Alas-#{version}-arm64.dmg"
   end
   on_intel do
-    sha256 "8c095b727e18e1a07d6e82f2c1afdd1dda3721feff077ca71b0ac871a924b756"
+    sha256 "be3e382e796f52fed31be1538c75f74a2e48036a23bffc8385ea1dd11acdc953"
 
     url "https://github.com/mrmans0n/alas/releases/download/v#{version}/Alas-#{version}-x86_64.dmg"
   end
@@ -17,7 +17,7 @@ cask "alas" do
   homepage "https://github.com/mrmans0n/alas"
 
   conflicts_with cask: "alas-host"
-  depends_on macos: :sonoma
+  depends_on macos: :sequoia
 
   app "Alas.app"
   binary "#{appdir}/Alas.app/Contents/Resources/alas-host/alas-host"
