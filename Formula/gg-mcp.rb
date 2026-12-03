@@ -3,22 +3,22 @@ class GgMcp < Formula
   homepage "https://mrmans0n.github.io/git-gud/"
   if OS.mac?
     if Hardware::CPU.arm?
-      url "https://github.com/mrmans0n/git-gud/releases/download/v0.10.11/gg-mcp-aarch64-apple-darwin.tar.xz"
-      sha256 "7b06b929e0fc2621e0d5286c603a6bc99deb9068f087f08b2adbc9a9093bf749"
+      url "https://github.com/mrmans0n/git-gud/releases/download/v0.10.12/gg-mcp-aarch64-apple-darwin.tar.xz"
+      sha256 "883380a9ea99694db1f336c965bea861436bba8d37c7d3678b4b6ff4e67e221e"
     end
     if Hardware::CPU.intel?
-      url "https://github.com/mrmans0n/git-gud/releases/download/v0.10.11/gg-mcp-x86_64-apple-darwin.tar.xz"
-      sha256 "cd932fae46287748e51feaa57cb3b43d77b146af3c1515285daca0b09ff88146"
+      url "https://github.com/mrmans0n/git-gud/releases/download/v0.10.12/gg-mcp-x86_64-apple-darwin.tar.xz"
+      sha256 "81156ac9a2a9ee3ec207fe9ab41aff4fa283d1141d701bf1be3f450ee22f8757"
     end
   end
   if OS.linux?
     if Hardware::CPU.arm?
-      url "https://github.com/mrmans0n/git-gud/releases/download/v0.10.11/gg-mcp-aarch64-unknown-linux-gnu.tar.xz"
-      sha256 "9ee1d09a4bf2f49ca8062551b9c5d9755c805d840d5ae99c29606c90bfa5796a"
+      url "https://github.com/mrmans0n/git-gud/releases/download/v0.10.12/gg-mcp-aarch64-unknown-linux-gnu.tar.xz"
+      sha256 "04a77a6b6270a70b3e694d5a8b06c28bf66954375485b97d49424a53b0c9ff35"
     end
     if Hardware::CPU.intel?
-      url "https://github.com/mrmans0n/git-gud/releases/download/v0.10.11/gg-mcp-x86_64-unknown-linux-gnu.tar.xz"
-      sha256 "3e1f199ca76407264c59dd7285135e90585b3da15051e90231b059445232532b"
+      url "https://github.com/mrmans0n/git-gud/releases/download/v0.10.12/gg-mcp-x86_64-unknown-linux-gnu.tar.xz"
+      sha256 "9e2253335d314d8e05a47e1094b5a4fb596f66c16fd8de884f81017f4ee38518"
     end
   end
   license "MIT"
