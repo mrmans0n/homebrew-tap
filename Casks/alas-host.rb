@@ -21,6 +21,9 @@ cask "alas-host" do
 
   binary "alas-host/alas-host"
 
-  zap launchctl: ["io.nlopez.alas.host", "io.nlopez.alas.host.*"],
+  zap launchctl: [
+        "io.nlopez.alas.host",
+        "io.nlopez.alas.host.*",
+      ],
       trash:     "~/Library/LaunchAgents/io.nlopez.alas.host*.plist"
 end
