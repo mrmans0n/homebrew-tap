@@ -3,22 +3,22 @@ class GgStack < Formula
   homepage "https://github.com/mrmans0n/git-gud"
   if OS.mac?
     if Hardware::CPU.arm?
-      url "https://github.com/mrmans0n/git-gud/releases/download/v0.10.13/gg-cli-aarch64-apple-darwin.tar.xz"
-      sha256 "0cea8550ed30490d4accde694343b3f1a5399c652e67cdf208f6f79c407d81a2"
+      url "https://github.com/mrmans0n/git-gud/releases/download/v0.11.0/gg-cli-aarch64-apple-darwin.tar.xz"
+      sha256 "723340fbda26998d985906f1a12c2751396015ff09a519b6a6f350a5d630a75d"
     end
     if Hardware::CPU.intel?
-      url "https://github.com/mrmans0n/git-gud/releases/download/v0.10.13/gg-cli-x86_64-apple-darwin.tar.xz"
-      sha256 "392c146970fbbf3e1277e503ce3781fd791859e31efdf3c52d972072552ee06c"
+      url "https://github.com/mrmans0n/git-gud/releases/download/v0.11.0/gg-cli-x86_64-apple-darwin.tar.xz"
+      sha256 "820ca2713645c92bc7e07690b073bb584a7d9238e8956a057a9c6cf381b72d83"
     end
   end
   if OS.linux?
     if Hardware::CPU.arm?
-      url "https://github.com/mrmans0n/git-gud/releases/download/v0.10.13/gg-cli-aarch64-unknown-linux-gnu.tar.xz"
-      sha256 "9f47c158e6fc5d3030f5c20ebc9cba889e10e92cbc5272bd449eb6756b451b8d"
+      url "https://github.com/mrmans0n/git-gud/releases/download/v0.11.0/gg-cli-aarch64-unknown-linux-gnu.tar.xz"
+      sha256 "da44f610896efff1425edcf70f2f1c37b4e1a57bb08ecada4b71ec39a3778b6e"
     end
     if Hardware::CPU.intel?
-      url "https://github.com/mrmans0n/git-gud/releases/download/v0.10.13/gg-cli-x86_64-unknown-linux-gnu.tar.xz"
-      sha256 "dd4b1348c710b66d64f4fac77bef70f700c57ea7eac4c74f81f804f739259d96"
+      url "https://github.com/mrmans0n/git-gud/releases/download/v0.11.0/gg-cli-x86_64-unknown-linux-gnu.tar.xz"
+      sha256 "b8e9fd8bed67f2a47a56966014bc03311e6c9e902168cc4eab4559789bc223a1"
     end
   end
   license "MIT"
