@@ -1,13 +1,13 @@
 cask "alas" do
-  version "0.24.19"
+  version "0.24.20"
 
   on_arm do
-    sha256 "917f4bfc9d0bd81312f75eb0bc11aa4a1836ac4d974fc01c21ab6ac50b34726b"
+    sha256 "4c0152d695c85b95ee361443798ce73c01b6997419ee902e46799131a25e68f3"
 
     url "https://github.com/mrmans0n/alas/releases/download/v#{version}/Alas-#{version}-arm64.dmg"
   end
   on_intel do
-    sha256 "f35746d16c91b808ce6a2214186bfc57e2512bbabf29c9af6e8928894681b9fe"
+    sha256 "35285c8cbc880a2ce1300ac103d1f436c57eb78a32d6af3231b444fcc33ba317"
 
     url "https://github.com/mrmans0n/alas/releases/download/v#{version}/Alas-#{version}-x86_64.dmg"
   end
