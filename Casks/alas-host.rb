@@ -1,13 +1,13 @@
 cask "alas-host" do
-  version "0.24.22"
+  version "0.24.23"
 
   on_arm do
-    sha256 "45fc76e85b62348ae2d271d861427e30ba285143c4f950fa3e310c8eed33da84"
+    sha256 "f85343249db526223144a1390be002f73697cede92ed7434d913beed7fa48bcc"
 
     url "https://github.com/mrmans0n/alas/releases/download/v#{version}/alas-host-#{version}-arm64.zip"
   end
   on_intel do
-    sha256 "b59681e1ee21ccd3dff4a883ae3e41973e69be5feb7e4cf19f10d10ac7ed530e"
+    sha256 "d5835020e4d261d91bce92c22653a1b5dff6dd2ed7939e99687f3d57b8d3b8bf"
 
     url "https://github.com/mrmans0n/alas/releases/download/v#{version}/alas-host-#{version}-x86_64.zip"
   end
